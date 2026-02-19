@@ -1,0 +1,11 @@
+body {background-color: rgb(155, 223, 134);}
+h1 {text-align: center;
+    color: rgb(0, 92, 5);
+    font-size: 50px}
+    #Ima1 {margin-left: 27%;
+        border-color: rgb(2, 104, 24);
+        border-width: 30px;
+        border-style: double;}
+    h2 {text-align: center;
+    border-color: black;
+border-width: 7px;}
